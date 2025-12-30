@@ -1,0 +1,92 @@
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333;
+  font-weight: 600;
+}
+
+form.yellow {
+  width: 500px;
+  margin: 0 auto;
+  padding: 25px;
+  background-color: #fff8cc;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Labels */
+form label {
+  font-weight: 500;
+  display: block;
+  margin-bottom: 5px;
+  color: #444;
+}
+
+/* Inputs */
+form input[type="text"],
+form input[type="email"] {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+form input:focus {
+  border-color: #f0ad4e;
+}
+
+/* Error messages */
+form div[ngIf],
+form div.ng-invalid {
+  color: red;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+/* Contact section */
+[formArrayName="contacts"] {
+  margin-top: 15px;
+}
+
+[formArrayName="contacts"] input {
+  width: 70%;
+  margin-right: 10px;
+}
+
+/* Buttons */
+button {
+  padding: 7px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Add / Remove buttons */
+button[type="button"] {
+  background-color: #0d6efd;
+  color: #fff;
+}
+
+button[type="button"]:hover {
+  background-color: #084298;
+}
+
+/* Submit button */
+button[type="submit"] {
+  width: 100%;
+  margin-top: 20px;
+  background-color: #198754;
+  color: white;
+  font-size: 16px;
+}
+
+button[type="submit"]:disabled {
+  background-color: #9fc9b1;
+  cursor: not-allowed;
+}
+
+
+button + button {
+  margin-left: 8px;
+}

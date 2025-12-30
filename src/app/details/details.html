@@ -1,0 +1,10 @@
+<h2>Contact Details</h2>
+
+<div *ngIf="contact">
+  <p><b>Name:</b> {{ contact.fname }} {{ contact.lname }}</p>
+  <p><b>Email:</b> {{ contact.email }}</p>
+  <p><b>Address:</b> {{ contact.address }}</p>
+  <p><b>Phone Number</b>: {{contact.contacts}}</p>
+</div>
+
+<p *ngIf="!contact">No contact found</p>

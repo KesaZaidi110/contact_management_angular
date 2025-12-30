@@ -1,0 +1,47 @@
+<input
+  type="text"
+  [(ngModel)]="searchText"
+  placeholder="Search Contacts..."
+  class="search"
+/>
+
+<table class="contact-table">
+  <thead>
+    <tr>
+      <th>Full Name</th>
+      <th>Email</th>
+      <th>Address</th>
+      <th>Contacts</th>
+      <th>Edit</th>
+      <th>Delete</th>
+      <th>View</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr *ngFor="let cont of filteredContacts">
+      <td>{{ cont.fname }} {{ cont.lname }}</td>
+      <td>{{ cont.email }}</td>
+      <td>{{ cont.address }}</td>
+
+     <td>
+   <span *ngFor="let c of (cont.contacts || '').toString().split(','); let i = index">
+    {{ c }}<span *ngIf="i < (cont.contacts || '').toString().split(',').length - 1">, </span>
+  </span>
+</td>
+
+
+      <td>
+        <button (click)="editContact(cont.id)">Edit</button>
+      </td>
+
+      <td>
+        <button (click)="delete(cont.id)">Delete</button>
+      </td>
+
+      <td>
+        <button (click)="viewDetails(cont.id)">View</button>
+      </td>
+    </tr>
+  </tbody>
+</table>
